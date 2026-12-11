@@ -804,7 +804,9 @@ public class MainActivity extends Activity {
             String localizedGroup = localizeGroup(channel.group);
             Channel normalized = new Channel(channel.name, channel.url, localizedGroup,
                     channel.logo, sourceName);
-            unique.putIfAbsent(normalized.url, normalized);
+           if (unique.get(normalized.url) == null) {
+    unique.put(normalized.url, normalized);
+}
         }
     }
 
