@@ -50,7 +50,8 @@ import java.util.concurrent.Executors;
 /**
  * CHIMBA TV Premium. Responsive Android interface for phones, Android TV and TV sticks.
  * The two bundled/base playlists are always loaded; users may add more M3U sources.
- */
+ @androidx.media3.common.util.UnstableApi
+public class MainActivity extends Activity {
 public class MainActivity extends Activity {
     private static final String PRIMARY_PLAYLIST_URL = "https://iptv-org.github.io/iptv/index.m3u";
     private static final String SPORTS_ASSET = "canales_deportes.m3u";
@@ -424,7 +425,7 @@ public class MainActivity extends Activity {
         progressParams.leftMargin = dp(7);
         row.addView(progressBar, progressParams);
     }
-@androidx.media3.common.util.UnstableApi
+
     private void addContentArea() {
         contentFrame = new FrameLayout(this);
         mainContent.addView(contentFrame, new LinearLayout.LayoutParams(
