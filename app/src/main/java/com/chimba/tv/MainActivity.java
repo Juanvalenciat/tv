@@ -904,8 +904,13 @@ public class MainActivity extends Activity {
         if (requestCode != REQUEST_M3U_FILE || resultCode != RESULT_OK || data == null || data.getData() == null) return;
         Uri uri = data.getData();
         try {
-            final int takeFlags = data.getFlags() & Intent.FLAG_GRANT_READ_URI_PERMISSION;
-            getContentResolver().takePersistableUriPermission(uri, takeFlags);
+            final int takeFlags = data.getFlags()
+        & (Intent.FLAG_GRANT_READ_URI_PERMISSION
+        | Intent.FLAG_GRANT_WRITE_URI_PERMISSION);
+
+if (takeFlags != 0) {
+    getContentResolver().takePersistableUriPermission(uri, takeFlags);
+}
         } catch (Exception ignored) {
             // Some document providers do not offer persistable grants; the current session can still read it.
         }
