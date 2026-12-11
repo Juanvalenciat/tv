@@ -424,7 +424,7 @@ public class MainActivity extends Activity {
         progressParams.leftMargin = dp(7);
         row.addView(progressBar, progressParams);
     }
-
+@androidx.media3.common.util.UnstableApi
     private void addContentArea() {
         contentFrame = new FrameLayout(this);
         mainContent.addView(contentFrame, new LinearLayout.LayoutParams(
