@@ -19,7 +19,7 @@ import androidx.media3.ui.AspectRatioFrameLayout;
 import androidx.media3.ui.PlayerView;
 
 import java.util.Locale;
-
+@androidx.media3.common.util.UnstableApi
 public class PlayerActivity extends Activity {
     public static final String EXTRA_CHANNEL_NAME = "channel_name";
     public static final String EXTRA_CHANNEL_URL = "channel_url";
