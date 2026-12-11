@@ -973,7 +973,7 @@ if (takeFlags != 0) {
             return "Lista web";
         }
     }
-
+@androidx.media3.common.util.UnstableApi
     private void playChannel(Channel channel) {
         if (channel == null || channel.url == null || channel.url.trim().isEmpty()) {
             Toast.makeText(this, "Este canal no tiene un enlace válido.", Toast.LENGTH_LONG).show();
