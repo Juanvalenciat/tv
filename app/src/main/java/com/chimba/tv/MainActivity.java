@@ -897,7 +897,7 @@ public class MainActivity extends Activity {
                 .setNegativeButton("Cancelar", null)
                 .show();
     }
-
+@android.annotation.SuppressLint("WrongConstant")
     @Override
     protected void onActivityResult(int requestCode, int resultCode, Intent data) {
         super.onActivityResult(requestCode, resultCode, data);
